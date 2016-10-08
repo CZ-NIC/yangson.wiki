@@ -24,6 +24,12 @@ It is highly recommended to set up a virtual environment for Yangson development
    ```
    $ make install-deps
    ```
+   If you are prompted to upgrade *pip*, you can do that, too.
+
+1. Check that everything was correctly installed by running
+   ```
+   $ make test
+   ```
 
 When inside the virtual environment, the shell prompt should change to something like
 ```
@@ -49,3 +55,17 @@ The setup described above has a few consequences that have to be kept in mind:
   $ make deps
   ```
   and _commit_ the new content of `requirements.txt`.
+
+As an additional test suite,
+[doctest](http://www.sphinx-doc.org/en/stable/ext/doctest.html)
+snippets that are embedded in documentation can be executed:
+```
+$ cd docs
+$ make doctest
+```
+
+Documentation can be built locally by running
+```
+$ make html
+```
+in the ``docs`` subdirectory.
