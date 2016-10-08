@@ -56,7 +56,7 @@ The setup described above has a few consequences that have to be kept in mind:
   ```
   and _commit_ the new content of `requirements.txt`.
 
-As an additional test suite,
+As an additional test suite, all
 [doctest](http://www.sphinx-doc.org/en/stable/ext/doctest.html)
 snippets that are embedded in documentation can be executed:
 ```
