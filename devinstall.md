@@ -11,7 +11,7 @@ It is highly recommended to set up a virtual environment for Yangson development
 
 1. Create the virtual environment:
    ```
-   $ pyvenv yangson
+   $ python3 -m venv yangson
    ```
 
 1. Activate the virtual environment:
