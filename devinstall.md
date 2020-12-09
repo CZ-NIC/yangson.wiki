@@ -20,11 +20,17 @@ It is highly recommended to set up a virtual environment for Yangson development
    $ source bin/activate
    ```
 
-1. Install required standard packages inside the virtual environment:
+1. Install Python package `pip-tools`:
    ```
-   $ make install-deps
+   pip install pip-tools
    ```
    If you are prompted to upgrade *pip*, you can do that, too.
+
+1. Determine package dependencies and install required packages inside the virtual environment:
+   ```
+   $ make deps
+   $ make install-deps
+   ```
 
 1. Check that everything was correctly installed by running
    ```
