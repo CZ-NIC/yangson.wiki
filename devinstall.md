@@ -28,9 +28,9 @@ Yangson now uses [Poetry](https://python-poetry.org/) for managing dependencies 
    ```
 
 1. Documentation can be built locally by running
-```
-$ make html
-```
-in the ``docs`` subdirectory.
+   ```
+   $ make html
+   ```
+   in the ``docs`` subdirectory.
 
 See Poetry [documentation](https://python-poetry.org/docs) for further details.
