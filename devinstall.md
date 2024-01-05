@@ -15,6 +15,13 @@ Yangson now uses [Poetry](https://python-poetry.org/) for managing dependencies 
    $ poetry install
    ```
 
+   It is often useful to install other YANG tools, in particular
+   [pyang](https://github.com/mbj4668/pyang). To uo so, use the
+   following command instead:
+   ```
+   $ poetry install --all-extras
+   ```
+
 1. Activate the virtual environment:
    ```
    $ poetry shell
