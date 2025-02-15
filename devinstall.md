@@ -22,6 +22,11 @@ Yangson now uses [Poetry](https://python-poetry.org/) for managing dependencies 
    $ poetry install --all-extras
    ```
 
+1. Install poetry shell plugin:
+   ```
+   $ poetry self add poetry-plugin-shell
+   ```
+
 1. Activate the virtual environment:
    ```
    $ poetry shell
